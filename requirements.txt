@@ -5,7 +5,7 @@
 # 
 # Assuming Python 3.6
 
-GDAL==2.4.1
+GDAL==3.13.0
 Shapely>=1.6.4
 numpy>=1.11.0,!=1.16.0
 pygeoprocessing==1.8.0
